@@ -1,0 +1,51 @@
+Create a professional, full frontend for a waste management system called "Waste2Wealth" using React (JSX) and TailwindCSS. The frontend should be fully backend-ready using Axios, and include Material UI icons, buttons, and charts (Pie, Line, Bar). Use SweetAlert2 for alerts.
+
+Requirements:
+
+1. Project Setup
+- React with JSX (not TSX) using Vite.
+- TailwindCSS for styling.
+- Axios for API calls; frontend ready to connect to backend endpoints.
+- Material UI for charts, icons, and buttons.
+- SweetAlert2 for alerts.
+- Clean folder structure with components, pages, services, and assets.
+
+2. Public Pages
+- Home, About, Services, Recycle, DIY, Blog, Contact, FAQ, Testimonials.
+- Navbar with dropdowns and responsive design.
+- Footer component.
+
+3. Authentication
+- Login and Signup pages.
+- Role-based users: Normal User, Collector, Recycler, Employer.
+- After login, redirect to role-specific dashboard.
+
+4. User Dashboard (Role-Based)
+- Normal User: RequestPickup page.
+- Collector: CollectorDashboard page.
+- Recycler: RecyclerDashboard page.
+- Employer: EmployerDashboard page.
+- Extra pages: Orders, Notifications, Profile.
+- Each dashboard includes Material UI charts (Pie, Line, Bar) with sample data.
+- SweetAlert2 alerts for actions like marking pickups collected, confirming orders, notifications.
+- Role-based access so a user only sees their relevant dashboard pages.
+
+5. Admin Dashboard
+- AdminOverview, UsersManagement, JobPosting, EventDecisions, DashboardControl, AdminProfile.
+- Only accessible via a single admin email.
+- Full control over user dashboards and system overview.
+- Material UI charts and SweetAlert2 alerts included.
+
+6. Frontend-Backend Ready
+- Include `services/api.js` with Axios functions for:
+  `/login`, `/signup`, `/users`, `/pickup`, `/recycled-goods`, `/orders`, `/notifications`, `/admin/...`.
+- All forms, buttons, and actions ready to send/receive data from backend.
+
+7. Components
+- Navbar, Sidebar, Footer, Card, ChartComponent.
+- Reusable buttons, cards, charts, and modals.
+- Dark/light mode toggle.
+
+8. Output
+- All React `.jsx` files, TailwindCSS integration, Axios service, role-based routing, placeholder images and content.
+- Include ready-to-use JSX boilerplate for **all dashboard pages** with Material UI charts and SweetAlert2 alerts.
